@@ -34,7 +34,7 @@ const (
 )
 
 func main() {
-	listenAddress := getEnv("LISTEN_ADDRESS", ":80", false)
+	listenAddress := getEnv("LISTEN_ADDRESS", ":4180", false)
 
 	issuerURL := getEnv("ISSUER_URL", "https://accounts.google.com", false)
 	externalURL := getEnv("EXTERNAL_URL", "", true)

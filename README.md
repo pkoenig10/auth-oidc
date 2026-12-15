@@ -71,7 +71,7 @@ Users are authenticated using the configured OpenID Provider and authorized usin
 
 | Variable | Description | Required? | Default |
 |:-|:-|:-:|:-:|
-| `LISTEN_ADDRESS` | The network address the server listens on. | No | `:80` |
+| `LISTEN_ADDRESS` | The network address the server listens on. | No | `:4180` |
 | `ISSUER_URL` | The OpenID Connect issuer URL. | No | `https://accounts.google.com` |
 | `EXTERNAL_URL` | The external URL of this server. Used to construct the OAuth2 redirect URL. | Yes| - |
 | `CLIENT_ID` | The OpenID Connect client ID. | Yes | - |
